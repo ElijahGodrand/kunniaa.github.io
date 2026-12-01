@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '孙权、朱元璋、蒋经国的晚年同构性';
+        const CONTENT = `孙权晚年的大杀特杀，赤乌年间的二宫之争，杀吾粲、流放顾谭、逼死陆逊、赐死鲁王孙霸、废太子孙和，表面看是老糊涂、性格暴戾，但如果我们看利益结构，其实是他发现自己要被江东士族架空了，被迫掀桌子的回收权力。
+
+我们看一个朝代处在什么状态，看三个东西：军队、财税、人口在谁手里，只要这三个东西不出问题，就不会有大问题。
+
+从194年孙策渡江，到280年孙皓投降，东吴一朝86年的权力博弈，这三个东西放到东吴就是：部曲私兵、庄园田税、隐匿户口与山越人口。
+
+孙家作为外来军事强人的皇权，与江东门阀豪族，本地土著围绕这三样东西展开争夺战。双方的实力消长，决定了孙家采取的政治策略。
+
+第一阶段：暴力破局与江东合伙制确立194年—208年，孙策至赤壁之战前。
+
+孙策刚渡江时，江东处于无政府豪强割据状态，严白虎、王朗、刘繇等背后都是地方大族。此时江东的土地、人口和武装全在本地豪族手里。
+
+大量流民逃入深山成为山越，或者依附于顾、陆、朱、张等大族的庄园成为佃客和部曲，国家户籍编户齐民极少。
+
+豪族在地方修筑坞堡，自收田租，根本不向孙家交税。
+
+孙策起家的本钱只有父亲孙坚留下的几千淮泗旧部。
+
+孙家的策略：先血洗立威，再利益捆绑。
+
+191年，孙坚战死。孙策虚岁17，开始主事。小霸王孙策，武力拉满，早期对不肯合作的江东豪族极其残忍，名士许贡、吴郡大族盛宪、乃至陆逊的族叔陆康庐江太守，都被孙策直接攻杀或逼死。他用人头告诉江东士族：不服就得死。
+
+200年孙策遇刺，死掉了。18岁的孙权接班，局势逆转，孙家内部不稳，外部曹操虎视眈眈。孙权在张昭北来名士和周瑜淮泗与江东跨界豪族的建议下，改变策略，与江东豪族和解。
+
+孙权承认江东豪族对庄园土地、隐匿人口的所有权，免除其部分赋税，换取豪族出钱出粮支持孙家。
+
+江东深山里藏着几十万不交税、不当兵的山越人口。孙权与豪族联手镇压山越，抢出来的人口，强者为兵，羸者补户。精壮编入军队，老弱落户交税。
+
+**但是，谁打下来的山越，兵和人口就归谁统领，这直接催生了东吴最致命的制度，世袭领兵制**。
+
+第二阶段：制衡与扩张期208年—229年，赤壁之战至孙权称帝。
+
+赤壁之战大胜并夺取荆州后，东吴地盘扩大，孙权手里的筹码变多了，此时兵、税、人呈现出精细的三方制衡：
+
+军队是双轨制的。
+
+东吴皇权直属军队掌握在淮泗集团周泰、陈武、徐盛、吕蒙等和孙氏宗室孙瑜、孙皎、孙桓手里，拱卫京口与建业，是孙权的保命牌。
+
+地方世袭军部曲掌握在江东本土将领朱治、朱然、陆逊、全琮、贺齐等手里，驻扎在荆州前线和扬州各地。将领死后，兵权和部曲直接由儿子继承。
+
+人口与税收切蛋糕，东吴没有足够的现钱发军饷，孙权干脆把一个个县直接划给武将作为奉邑例如周瑜领江夏数县，吕蒙领寻阳，陆逊领华亭。奉邑里的税收和人口，直接归武将私人支配，不上交朝廷。
+
+朝廷财政主要依赖江东核心区丹阳、吴郡、会稽的国有屯田如毗陵典农校尉以及盐铁、海外贸易交州、夷洲的专卖税。
+
+这一时期孙权游刃有余，他绝不让江东本土豪族染指中枢决策权，用淮泗寒门压江东大族，吕蒙贫寒出身、周泰水贼出身，被孙权一路破格提拔到最高军事统帅位置，压制陆逊、全琮等大族子弟。
+
+......
+
+全文一万字，见知识星球“昆尼Kunniaa” 。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
