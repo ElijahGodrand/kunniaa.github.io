@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '象雄和吐蕃，为何消失如此彻底';
+        const CONTENT = `象雄和吐蕃bo1，已经是历史名词了。曾经非常辉煌。那为什么消失了呢？
+
+这种消失，成本巨大，几百年积累，几百万人口，那么大的成本，积累了什么经验呢？如果我们是它们的皇帝、君主、头领，我们该怎么应对呢？怎么才能延续呢？这是非常大的问题。我们的讨论，站在上帝视角，第一种含义的上帝视角。
+
+公元7世纪以前，青藏高原的主宰是象雄古国。当时的象雄疆域极为辽阔，横跨今天西藏西部、北部以及克什米尔和拉达克一带，拥有成熟的文字、独特的法律体系以及苯ben3教文化中心。
+
+苯教混合了万物有灵、祖先崇拜、占卜巫术与山神地祇崇拜，象雄的君主叫赞普，在民间具有神圣性，军事扩张与尚武精神也符合游牧和半农牧集团的生存逻辑。
+
+早期，象雄是霸主，吐蕃只是雅砻long2河谷一个刚刚崛起的部落联盟，双方处于一种微妙的共处与博弈状态，吐蕃的历代赞普，还有吐蕃王室，身边都长期聘用象雄的苯教大师担任国师，在仪式、历法和军事占卜上高度依赖象雄。
+
+公元7世纪初，吐蕃赞普某某干布统一了雅砻周边诸部，开始将目光投向西部强大的象雄。某某干布迎娶象雄王李迷夏的妹妹李迷萨为妃，又将自己的妹妹赞蒙赛玛噶嫁给象雄王李迷夏。两大高原势力和亲，某某干布通过妹妹搞清了象雄内部王室与贵族的结构。
+
+公元644年前后，某某干布的妹妹赞蒙赛玛噶在象雄王宫受到冷落，派心腹向哥哥某某干布传递密信，信中附上了一枚松石，暗示可以出兵。某某干布随即亲率大军突袭象雄腹地，在赞蒙赛玛噶的配合下，伏杀了象雄王李迷夏。象雄帝国在失去核心统帅后迅速土崩瓦解，其领土被吐蕃正式吞并，人口被编入吐蕃的军事行政体系。
+
+吞并象雄对吐蕃而言是决定命运的一步。吐蕃借此获得了整个藏北草原的战略纵深与海量战马牛羊，同时，吐蕃全盘吸收了象雄的苯教精英与文化体系。
+
+被征服的象雄遗民并未彻底臣服，公元677年象雄曾爆发过一次大规模复国战争，但很快被吐蕃镇压，从此象雄作为一个独立政治实体彻底退出历史舞台，只留下冈仁波齐峰脚下的废墟与苯教传统。
+
+吐蕃日益强盛。
+
+吐蕃疆域的极盛期在8世纪末至9世纪初，也就是唐代安史之乱之后，其控制范围横跨东亚、中亚与南亚的交界地带，涵盖中国西部的大片领土以及周边多个南亚和中亚国家的部分地区。
+
+吐蕃的核心腹地是西藏自治区全境，包括拉萨、日喀则、山南、林芝、昌都、那曲和阿里地区。
+
+向北延伸，包括青海省的绝大部分区域，青海湖周边、柴达木盆地、河湟谷地以及玉树、果洛等地，这里曾是吐蕃经略河西与关中的前沿跳板。
+
+向东北方向，吐蕃趁唐朝内乱拿下了河西走廊与陇右地区，相当于今天的甘肃省大部以及宁夏全境，包括敦煌、酒泉、张掖、武威、兰州、天水以及银川、固原一线，甚至一度向东推进到今天陕西省的凤翔、彬州乃至短暂攻入长安。
+
+......
+
+全文九千六百字，见知识星球“昆尼Kunniaa” 。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
