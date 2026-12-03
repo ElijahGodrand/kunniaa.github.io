@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '精神战力：债';
+        const CONTENT = `**人不能有任何负债**。
+
+任何债务都有害的，不论大小。
+
+为什么不能有负债？因为负债就意味着把未来的钱给别人，本质是把未来的时间给别人，其结果就是要么没有未来，要么未来是奴隶。
+
+什么叫没有未来？比如，债务一高，未来的人口的就没有了，不生了。相当于把债抹掉了。没有未来，就是把债躲掉了，谁生孩子，谁的孩子就去承担债务。
+
+什么叫未来是奴隶？用时间干活，干活的钱归了别人，就是奴隶。
+
+有人说我的债是30年还，每个月只要还一点点钱就行了，很小的债务没什么关系吧？不至于没有未来，不至于是奴隶吧？
+
+有关系，债务这个东西，象粑粑。身上只要有粑粑就会散发异味，别人就离的远远的，人很残忍，看到粑粑就走远点，至于这个粑粑是大还是小，没有差别，即使就一点点粑粑，也一样恶心。
+
+狗喜欢粑粑，身上又粑粑，狗会摇头晃脑围着打圈，很开心。
+
+那么，怎么看债的问题呢？
+
+当面临不得不借债解决问题的情况，不能借债，要想办法把债务转化成别的东西，可以是股份，可以是过去的积累，可以是未来的合作。不管怎样，不能把债务这种坚固的东西绑在身上。
+
+如果没有这些任何办法，说明过去活得太傻了。没积累，没人气，没资源，啥都没有。那只能说就是个天生奴隶的命，就认命吧。
+
+如果很厉害，可以借债，但是这个债务要让别人去还。很多国家的政府经常欠债，这种债务的是某些人发财，其他人承受结果。如果能做到这一点，那也可以。这是坏人。
+
+宁可做一个坏人，也不要做奴隶，坏人的地位比奴隶的地位要高，如果只能在坏人和奴隶之间选一个，必须选坏人，不当奴隶。
+
+所有鼓励借债的人，鼓励借债机构，都是在坑人，都是在忽悠。
+
+比如有一个非常出名的女博主在节目里说，哎呀，现在的经营贷很便宜呀，利息也就两三个点，如果给打折的话，可能也就一两个点，借了这个去做生意，怎么着都不会亏。
+
+这个是胡说八道。
+
+背后的大坑是这样的：如果从银行借了一笔钱，这笔钱数额比较大，这笔钱，通常是一年期的，到期了，银行会要求先把这个钱还了，然后重新续借。
+
+如果没有跟银行打交道的经验，通常会把借到的都投入到生产，一年到期，急切之间抽不出钱的，因为抽不出这个钱，所以不得不去借一些高息的过桥贷款先给银行还上，然后再去跟银行重新续，把钱续出来，再还给过桥贷款。
+
+但是很有可能你把钱还给银行之后，银行不给你续贷了，说贷款下不来，这个时候就完了，过桥贷款那么多的利息，怎么还得起？
+
+银行经常会这么搞，银行鬼精的很，借了银行的钱，银行就有资格用各种方式看你的一切经营数据，他就知道你搞这个东西是什么东西，有没有价值，能从你这儿搞多少钱，以及如何坑你，知道你的弱点，知道你的账期。甚至极有可能，银行跟其他人联手，你不需要过桥吗？那我介绍一个过桥资金给你。平白无故的在短短几天之内弄走你好几个点。
+
+有时候，某些中小银行跟某些人联手，是可以把有贷款的另一些人和某些企业，搞破产，然后用低价把别人资产吃掉。
+
+......
+
+全文一万字，见知识星球“昆尼Kunniaa” 。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
