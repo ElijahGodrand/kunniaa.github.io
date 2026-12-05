@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = 'AI无法战胜的群体：阿米什人';
+        const CONTENT = `AI和大模型的疯狂发展，让很多群体和行业出现生存危机。但是，世界上有一些群体，完全不受AI的影响，甚至未来可能打赢AI和大模型，为我们的生存提供了极有价值的示例。
+
+按照阿米什人的方式生存，AI无可奈何。
+
+引用一些评述：
+
+“宾夕法尼亚州的阿米什人正悄无声息地在整个美国传播一种自由意志主义社会，其增长速度比任何其他社会都快。”
+
+“阿米什人不想与政府有任何瓜葛。 他们虽然缴税，但不参加医疗保险、失业保险或养老保险。他们本可以领取失业救济金，但那会让他们依赖国家，所以他们不接受。 遇到问题，就由家庭或社区来解决。”
+
+“与许多人的看法不同，他们并非拒绝所有技术，而是拒绝那些会让他们依赖电力和石油的技术。 阿米什人确实有自己的技术体系，拥有自己的农业设备，并不断加以改进，甚至还有技术和性能展示会／博览会！”
+
+“阿米什人的人口每20年就会翻一番！如今，他们已有超过40万人，正在美国各地建立新的聚居地，甚至还向墨西哥和加拿大方向扩张。在过去9年里，他们建立了近200个新聚居地。就这样，一个由移居海外的阿尔萨斯人、普法尔茨人和瑞士人的后裔组成的宗教社群，正悄然渗入美国各州，在那里建立完全无视政府的聚居地。如果人口翻番的速度持续下去，200年后，美国人口就只剩下一些性格古怪、信奉自由意志主义的南德人和瑞士人的后裔了。”
+
+阿米什人的源头是什么？来自500年前的欧洲宗教剧变。
+
+1525年，瑞士苏黎世爆发了再洗礼派运动。当时新教改革虽然打破了天主教会的垄断，但依然与世俗政权紧密捆绑，婴儿一出生就必须受洗，自动成为教会和国家的双重臣民。
+
+一批激进信徒提出，信仰必须是成年人清醒自主的决定，拒绝婴儿洗礼，拒绝向世俗政府宣誓，拒绝服兵役，拒绝担任公职。这一选择触怒了当时的天主教和新教政权，随后数十年间，他们在瑞士、德国南部和奥地利遭到残酷的围剿、溺毙和火刑。
+
+1536年，荷兰人门诺·西蒙斯加入再洗礼派，把散落在各地濒临灭绝的信徒重新凝聚起来，确立了和平主义、简朴生活和与世俗保持距离的核心准则，这一群体后来被称为**门诺派**。
+
+1693年，瑞士长老雅各布·阿曼认为门诺派在世俗妥协中变得过于松散，主张必须严格执行教规与逐出教会制度，于是带领一批追随者在瑞士、法国阿尔萨斯和德国普法尔茨地区独立出来，这就是阿米什人的源头。
+
+1720年代至1770年代，由于欧洲大陆战乱频繁且宗教迫害不断，宾夕法尼亚抛出了宗教宽容和肥沃农田的橄榄枝，第一批阿米什家庭横渡大西洋，在兰开斯特县等地定居。
+
+1850年代至1870年代，北美工业化浪潮席卷农村，阿米什内部爆发了关于是否接纳现代技术与世俗风俗的大分裂，最终分化出最守旧的旧秩序阿米什派以及相对温和的门诺派分支。旧秩序阿米什派就是今天的阿米什人。
+
+......
+
+全文一万字。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
