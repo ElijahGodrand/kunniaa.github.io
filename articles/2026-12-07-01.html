@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = 'AI无法战胜的群体：胡特尔派';
+        const CONTENT = `*这个教派，非常接近理想的共产主义*。
+
+恩格斯在19世纪研究空想社会主义和早期基督教历史时，曾高度评价过胡特尔派。
+
+*它比现实世界的共产主义更有生命力更成功*。
+
+*胡特尔派有五百多年的历史*。
+
+16世纪宗教改革期间，奥地利蒂罗尔和摩拉维亚的再洗礼派信徒在能否使用武力自卫上发生决裂。主张绝对非暴力、拒绝佩剑、拒交战争税的和平主义者被逐出当地社区。
+
+1528年，在逃亡途中，他们依照《使徒行传》初期教会的模式，把所有随身财物铺在斗篷上集中分配，正式确立了财产公有制。
+
+1533年，来自蒂罗尔的帽匠雅各布·胡特尔接任领袖，将分散混乱的难民改造成纪律严明、分工高效的公社定居点。
+
+1536年，胡特尔在奥地利因斯布鲁克被捕，遭受酷刑后被绑在火刑柱上烧死，其妻随后也被处决，教派自此以他的名字命名。
+
+在神圣罗马帝国宗教宽容度较高的摩拉维亚地区，胡特尔派迎来了欧洲历史上的巅峰期。全盛时期建立了约100个大型定居点，总人口高达 *3万人*。他们的制陶、钟表、马车制造、纺织、外科手术和酿酒工艺冠绝中欧，甚至受到欧洲王室贵族的争相聘用。他们建立了全欧洲最早的普及教育系统，识字率远超同时代的欧洲平民。
+
+1618年欧洲三十年战争爆发，天主教哈布斯堡王朝占领摩拉维亚，对拒绝参战和改宗的胡特尔派展开血腥清洗与驱逐，随后爆发的黑死病又夺走了三分之一人口，信徒锐减至不足千人。
+
+幸存者被迫一路向东逃亡，辗转迁徙至斯洛伐克、匈牙利、罗马尼亚。在奥斯曼帝国劫掠与耶稣会强迫改宗的双重夹击下，公有制一度崩溃。
+
+1770年，仅存的不到百名信徒受俄国贵族邀请，跨过喀尔巴阡山脉迁往沙皇俄国，被赐予土地、宗教自由和永久免服兵役特权。在这里，他们休养生息了整整一百年，并重新恢复了古老的公社公有制。
+
+1870年代，沙皇政府推行俄国化政策，取消了所有德语少数族群的免兵役特权，要求强制征兵。
+
+1874年至1879年间，约1,200名胡特尔派信徒分批跨越大西洋，移民至美国达科他领地。其中约400多人坚持重组了最早的三个公社定居点，其余人选择了类似门诺派的私有制农场，现代所有北美公社胡特尔派都是这400多人的后裔。
+
+1917年美国参加第一次世界大战后，绝大部分胡特尔派定居点在1918年集体迁往加拿大西部草原省份阿尔伯塔、曼尼托巴和萨斯喀彻温省。
+
+二战后，北美法治日趋完善，胡特尔派凭借极高的生育率，*平均每17-20年人口翻一番*，和现代化的集体大农业模式迅速扩张。
+
+如今，全球约有 5万多名胡特尔派成员，分布在美加两国超过 *500个* 独立定居点中，成为了北美农业与高端制造业的成功者。
+
+*胡特尔派几乎一比一还原了人们想象中各尽所能、按需分配的共产主义图景*。
+
+生产资料绝对公有，所有土地、大型农业机械、工厂、房屋甚至汽车，全部定居点区集体所有，没有任何私人资本家，也彻底消灭了剥削。
+
+......
+
+全文七千字。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
