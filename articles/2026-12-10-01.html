@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '《圣斗士星矢》披着希腊神话的外衣，精神是武士道和昭和时代。';
+        const CONTENT = `*雅典娜是天皇，教皇是幕府将军*。
+
+神权雅典娜是名义最高领袖，跟实际掌权者撒加是分离的。这是日本历史上延续了近七百年的核心政治传统。
+
+如果把圣域的架构跟幕府时期作对照，几乎严丝合缝：
+
+天皇被视为神的后裔，拥有最高血统；雅典娜是神明转世，代表大地的爱与正义，是圣域最高领袖。幕府时代，天皇深居京都御所，不直接带兵打仗，也不管日常行政，负责祭祀和维持精神正统；雅典娜也不指挥战斗，更多时候处于被保护、祈祷或献祭承受苦难的圣女态。天皇作为国民精神凝聚核心，不作战，雅典娜也上战场，靠慈爱、宽恕和神圣光环感化。
+
+幕府将军的名义是征夷大将军，理论上由天皇任命，替天皇管理天下军政；圣域的教皇同样是雅典娜的地上代理人，负责日常行政、任命圣斗士和发布军事指令。
+
+双子座撒加刺杀前任教皇并取而代之，对外宣称雅典娜年幼由自己全权代理圣域政务，甚至派人暗杀年幼的雅典娜，跟历史上幕府将军，如足利幕府、德川幕府架空天皇、控制皇室的权力游戏如出一辙。
+
+*黄金圣斗士，是战国大名的尊王与佐幕*。
+
+十二宫之战是日本幕末时期倒幕派与佐幕派斗争的翻版。
+
+盲从体制的佐幕派，如修罗、迪斯马斯克、阿布罗狄，他们认为听从教皇的命令就是维持圣域秩序，哪怕隐约觉得教皇有问题，也选择服从现行掌权者，类似效忠幕府的谱代大名。
+
+觉醒反叛的尊王派，如艾俄洛斯、穆、童虎，他们发现教皇背叛了雅典娜，便立刻以清君侧、护正统的名义起兵反抗。在日本人看来，只要是为了效忠最高精神图腾，推翻当权者，是最高级别的大义，比如历史上的明治维新和尊王攘夷。
+
+星矢五小强+穆、童虎、艾俄洛斯，是倒幕维新派，口号：大政奉还，把圣域的统治权还给真正的雅典娜。
+
+他们以下克上，青铜挑战黄金，在现行体制看来是叛乱分子，但因为他们手里握着真正的雅典娜，因此占据了最高道德制高点，大义名分。
+
+伪教皇撒加+忠于教皇厅的黄金圣斗士，是佐幕派，口号：公武合体，维护幕府法度。
+
+他们掌控着圣域的官方机构、军队和话语权，把城户纱织定性为冒牌货，把星矢等人定性为逆贼。
+
+决定胜负的关键是雅典娜或天皇在谁手里。
+
+在日本幕末的戊辰战争，比如鸟羽伏见之战，幕府军原本装备精良、人数占优，但一旦倒幕派亮出了代表天皇正统的锦之御旗，幕府军军心涣散，很多原本效忠幕府的大名立刻倒戈，因为在武士道伦理中，对抗天皇就等于成了朝敌，国家的叛徒，这是武士无法承受的耻辱。
+
+《圣斗士》十二宫篇的高潮戏码复刻了这个场景：
+
+青铜圣斗士拼尽全力也很难消灭黄金圣斗士。真正终结战斗的，是星矢举起雅典娜之盾，雅典娜本人走到教皇厅面前，残存的黄金圣斗士，沙加、穆、米罗、艾欧里亚等，立刻集体下跪倒戈，撒加统治解体。
+
+......
+
+全文七千字。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
