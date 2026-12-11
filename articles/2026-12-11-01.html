@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '如何本地部署大模型';
+        const CONTENT = `本地部署大模型，会越来越重要，越来越赚钱。因为企业不会把数据给大模型公司，泄露自己的机密，失去竞争优势。现在，连A畜已经开始给客户做本地化部署了。
+
+*本地化部署，最好用苹果的硬件，性价比最高*。
+
+如果在单台MacStudio上流畅运行最新开源DeepSeek模型。推荐配置：MacStudioM5Ultra，512GB统一内存，4TBSSD，价格16万。其中，贵的是内存，其他配置不变，如果内存降到256GB统一内存，价格就是9万。
+
+2026年底，DeepSeek最强开源系列包含旗舰级DeepSeek-V4-Pro，1.6T总参数、主力均衡模型DeepSeek-V4.1-Flash，552B总参数，以及经典DeepSeek-V3.2/R1（671B–685B总参数）。它们是混合专家MoE架构必须将所有参数常驻内存，内存容量与带宽直接决定能否运行及生成速度。
+
+大模型本地推理的瓶颈在于内存容量装得下权重，内存带宽决定每秒输出token数，即推理速度）。
+
+MacStudio，M5Ultra，512GB统一内存，内存带宽1.2TB/s，单机最强，可运行量化版V4.1-Flash、4-bit满血V3.2/R1。
+
+MacStudio，M3Ultra，512GB统一内存，内存带宽819GB/s，运行4-bit量化版V3.2/R1，约15–18tokens/s，或3-bit量化版V4.1-Flash。
+
+MacStudio，M5Max/M4Max，128GB统一内存，内存带宽614/546GB/s，运行2-bit混合量化V4-Flash（284B）、70B蒸馏版模型。
+
+这些模型都很大，单个未量化或高比特权重文件350GB–900GB，SSD至少4TB，避免模型下载与格式转换时空间不足。
+
+*DeepSeek具体配置*。
+
+DeepSeek-V3.2/R1，671B–685B总参数，经典满血版。单机优化方案：使用Q4_K_M（4-bit量化）或MLX4-bit格式后，模型体积压缩至380GB–430GB。在512GB版M3Ultra/M5Ultra上可加载，实测生成速度可达18–25+tokens/s，满足日常高强度编程与深度推理。
+
+DeepSeek-V4.1-Flash，552B总参数，官方原版（FP4+FP8混合精度）权重约475GB（含183GB的Engram记忆表）。在512GB内存的M5Ultra上，利用4-bit量化（约432GB）或3-bit量化（约348GB）配合macOS显存上限解锁即可直接运行。由于其采用混合注意力架构，1M上下文的KVCache仅占不到1GB，长文本几乎不额外消耗内存。
+
+DeepSeek-V4-Pro，1.6T总参数，超大规模旗舰，即便经过4-bit量化，权重体积仍高达800GB–920GB，单台512GBMacStudio无法容纳。需采用双机甚至三机MacStudio（512GB×2）通过Thunderbolt5（雷雳5）高速直连，使用分布式推理框架按层切分模型权重，或改用更激进的2-bit动态量化，仅量化路由专家层，保留核心层精度。
+
+*软件栈配置*。
+
+首选苹果MLX框架，AppleSilicon专属，优先使用基于MLX框架的推理引擎，如\`mlx-lm\`或集成MLX的LMStudio，相比传统的\`llama.cpp\` GGUF格式，MLX对苹果统一内存与GPU神经加速器深度优化，推理吞吐量通常高出20%–30%。
+
+解除macOS显存（WiredMemory）限制，在终端执行\`sudosysctliogpu.wired_limit_mb=460000\`，512GB内存，只预留约50GB给系统，防止加载400GB+大模型时触发系统内存交换导致速度暴跌。
+
+动态混合量化DynamicQuantization，避免对整个模型进行无脑2-bit量化，会导致逻辑严重退化，应选择UnslothDynamic2.0或自定义量化权重，对注意力机制和共享专家层保持4-bit/6-bit高精度，仅对庞大的路由专家层压缩至2-bit/3-bit，从而在节省40%内存的同时保留95%以上的智力水平。
+ 
+ KVCache量化：在长上下文（如128K以上）对话时，开启\`Q8_0\`或\`FP8\`级别的KVCache量化，进一步降低内存碎片并提升首字响应速度（TTFT）。
+
+如果要做科研类得任务，属于深度逻辑推理与科研分析，模型精度与高比特量化是首要前提，过度压缩会破坏多步数学证明与科学推导的严谨性。
+
+......
+
+全文五千字。
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
