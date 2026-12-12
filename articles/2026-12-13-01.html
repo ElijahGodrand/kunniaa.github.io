@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '工业大脑的工作流设计';
+        const CONTENT = `**给制造业做大模型方案，什么最重要**？
+
+如果是民企，**让老板看到钱**。他投两百万，三百万，五百万，能几年回本？一年？两年？三年？超过三年，估计不太愿意。如果两年会本，肯定干的。如果一年回本，你是他的挚爱亲朋，手足兄弟。
+
+回本要搞精算，做得好，有赚不完的钱。
+
+如果是非民企，那就有点复杂了。得考虑到很多因素，技术反不重要，效果是否显著，也不一定重要。一言难尽，可以很容易，可以很难，象魔都的天起，星期天尼玛30度，夏天一样，星期一10度，冻得像个孙子。
+
+民企可能确定性稍微高一点，只需要搞定一个人就行。
+
+技术细节上，**怎么设计业务痛点Agent自主工作流**？
+
+有了各种工具tools，不需要写硬编码逻辑，在Agent中配置定时巡检任务CronAgent加上交互问答入口：
+
+痛点之一，成本损耗与设备良率诊断，每日晨间7:30自动巡检。
+
+Agent对比昨日各产线单耗与良率基准线，锁定波动超过5%的异常工单，关联调取对应时段的设备停机日志、工艺参数及物料批次，交叉验证找出最大嫌疑因子，输出《昨日异常损耗与良率根因诊断书》。
+
+痛点之二，库存积压与采购排产优化，每周一凌晨自动巡检。
+
+Agent扫描全库物料周转天数，结合未来4周ERP销售订单与BOM需求表，识别高库存且未来无排产的呆滞料，以及交期长但安全库存不足的缺料风险，输出《本周呆滞料消化建议与采购调整清单》。
+
+痛点之三，管理层自然语言随时查数，7×24小时随问随答。
+
+比如，老板在即时工具上问，上个月华南区订单的毛利率为什么比前两个月低了3个点？Agent自动拆解问题查售价变化、查原材料采购涨价、查加班工时费与返工损耗，20秒内回复文字结论+成本构成对比图表。
+
+**分阶段实施，避免上来就搞个大的，逐步推进**。
+
+第一周，硬件与基座，采购MacStudio128GB内存，2TBSSD，部署\`MLX\`推理引擎+Qwen2.572BInstruct4bit或Qwen372B，调试通\`pi agent\`的本地Shell与Python沙箱调用。
+
+第二周，打通一个闭环场景，先不要接全厂所有表，挑最痛的一个点，比如原材料损耗与良率排查，只把相关的5–8张ERP、MIS表和Excel报表导入DuckDB，写这几张表的业务字典，跑通第一份自动诊断报告。
+
+第三周，上线管理层查数与图表面板，接入即时通讯，让管理层开始用自然语言测试查数，根据提问时暴露出的口径误解，不断补充完善\`businessglossary.md\`。
+
+......
+
+全文五千字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
