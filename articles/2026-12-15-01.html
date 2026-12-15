@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '压力摧毁孩子健康和发育';
+        const CONTENT = `**这些压力对孩子极其有害**：
+
+父母长期对孩子不满，挑剔，提出无法达到的成绩指标；
+
+父母动不动就冷战、拉黑脸、几天不跟孩子说话，把孩子当成透明人；
+
+让孩子过早承担父母的情绪垃圾，父母把孩子当成情绪垃圾桶，跟孩子哭诉生活有多苦、另一半有多混蛋、活着多没意思。
+
+奖惩全凭心情，同样一件事，大人心情好时笑嘻嘻，大人心情不好时就是一顿暴打羞辱。
+
+父母把家里没钱、挣钱太难、养你花了多少钱挂在嘴边，给孩子植入沉重的生存恐惧和原罪感，活在紧缩和愧疚。
+
+家里隔三差五吵架摔砸；
+
+家里经常忽悠打压孩子的长辈；
+
+家里有人性格执拗；
+
+家里有人长期酗酒、赌博、情绪不稳定；
+
+学校老师经常施加压力；
+
+同学霸凌，隐形的冷暴力，比如被小团体故意孤立、背后造谣传闲话、起侮辱性外号；
+
+睡眠不足，学校早上6点多早读、晚上11点才写完作业，睡眠不足是直接慢性应激源，强迫肾上腺持续分泌皮质醇来维持大脑清醒，把身体拖入慢性炎症状态。
+
+随意翻看孩子的日记、手机聊天记录、不敲门直接进卧室，把孩子的糗事和秘密当成饭桌上的笑料讲给亲戚听；
+
+父母拿孩子的短板去对比别人的长板，不管孩子取得什么进步，得到的永远是这有什么了不起、比你强的人多得是；
+
+嘲笑孩子的身高、长相、胖瘦、皮肤，吃饭时严格监控孩子吃几口饭、指责孩子贪吃或挑食；
+
+从早到晚被日程表填满，发呆、看蚂蚁、散步10分钟被视为浪费时间、遭到指责；
+
+所有压力的本质就是，长期处在一个让自己感到不安全、不被尊重、没有掌控感，却又无力逃离的牢笼里。
+
+如果跟孩子关系遇到问题，怎么解决？
+
+我推荐性价比最高，成本最低方式：**买几本魏书生的书，反复看，遇到问题就看，把思维调整到跟魏书生一样，从魏书生那里找到解决方案**。
+
+**魏书生是国内我唯一认可的教育家**。
+
+他情绪稳定，有幽默感，永远不把负面情绪倾倒给学生。当班主任几十年，不对学生发火、训斥或羞辱。学生犯了错，不罚站、不叫家长、不写检讨，不羞辱学生自尊，让学生写心理说明书分析自己当时大脑是怎么想的，或者去唱一首好听的歌、做一件好事来弥补。
+
+他放权，让孩子自我管理，保护孩子的自主感。在班级里搞的是民主自治和承包责任制，班级里几十项琐事，大到学习计划、班规制定，小到开关门窗、擦黑板、管粉笔，全部承包给不同的学生，做到人人有事做、事事有人管。有时考什么试、留多少作业、怎么讲课，经常和学生商量着来。当孩子拥有了掌控感和主权，大脑的皮质醇就会大幅下降，内在动力和多巴胺自然就激活了。
+
+他重视身体锻炼与大脑休息，不搞疲劳战。每天不管学习多紧张，学生必须坚持长跑锻炼，必须每天做眼保健操和深呼吸气功放松，每天早上必须全班大声唱歌，而且绝不准乱加班、乱补课、乱占自习课。他用实践证明，身体强健、大脑供氧充足、皮质醇水平低的学生，40分钟课堂效率远高于那些昏昏欲睡、熬夜刷题14个小时的小牛马。
+
+他给学生输入了高密度的真实世界信息。在盘锦带班时，自己经常到处开会出差，一走就是十天半个月，教室里没有老师盯着，学生照样有条不紊地自学、讨论、跑步、考试，成绩依然遥遥领先。他鼓励学生大量阅读课外书、办报纸、写日记、观察社会生活，培养的是离开老师依然能独立生存、自我驱动的完整的人。
+
+魏书生这套方法要求教育者本人必须具备极高的自我修养、情绪稳定、对人性发自内心的尊重，以及敢于放权的管理智慧。**对于绝大多数自己都活在焦虑、控制欲和无能里的家长和老师来说，学习魏书生太难了，他们只能退回最原始、最省脑子的打骂、刷题和高压恐吓的老路**。
+
+......
+
+全文一万五千字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
