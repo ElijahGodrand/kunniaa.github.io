@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '黄金，终极王者';
+        const CONTENT = `**（本文不构成任何投资建议，仅为历史、哲学、价值的思考）**。
+
+黄金， 永不变质，白银、铁、铜都会氧化，黄金不会。
+
+黄金软，易于分割。
+
+黄金稀缺，单位质量价值高。
+
+黄金每年产量增长大致1.7%~2%，跟全球GDP增幅类似。
+
+黄金很难伪造，人造黄金成本，需要用粒子加速器，费用比真黄金高几百倍。
+
+这五种属性，让黄金成为最适合当货币的金属。
+
+唯一在历史上能和黄金平起平坐过的是白银。
+
+白银的熔点比黄金还低，容易冶炼、分割，延展性也好，储量比黄金多出十几倍，正好弥补了黄金太贵重、无法用于日常买菜吃饭这种小额交易的缺陷。
+
+几千年来，人类是金银复本位制：大额支付用黄金，日常流通靠白银。
+
+但白银还是输了，因为白银容易氧化变黑，不符合绝对不变质的标准，还因为白银储量太大了，一旦发现大型银矿，白银产量暴增，导致恶性通货膨胀，货币信用随之崩塌，比如16世纪美洲波托西银矿就导致通膨。
+
+**即使是白银，一旦开采量上升，也会导致类似纸币滥发的结果**。
+
+黄金是最完美的货币，终极王者。
+
+**怎么判断一个国家处于上升期？黄金流入的时候。怎么判断一个国家处于下降期？黄金流出的时候。**
+
+**黄金流入，意味着积累别人无法改变无法抢夺的资源**。
+
+积累财富，就要积累别人**无法改变这种东西**，**难以抢走的东西**。美元可以增发。债务可以违约。科技、文化、制造业、大模型、显卡、内存、光纤、量子、火箭，所有这些都是可学习、可复制，只要投入资源，就能搞得不差，甚至可以替代。
+
+黄金无法替代，黄金就是黄金。黄金的走向就是实力的走向。 
+
+所以当你失去黄金，就意味着你也会逐渐失去其他的东西，失去了最重要的、最不可替代的东西，那么你的可替的资源也会逐渐失去。
+
+买入黄金，就好像在文明六发明了重型巡洋舰，可以远火攻击别人，别人打不到你，这种感觉非常爽，可以上无限杠杆，还能必赢。
+
+这就是金标准。
+
+**但黄金又不得不退出货币角色**。
+
+人类进入工业革命，技术进步和生产力爆发的速度是指数级的，全球商品和服务的总量每年都在以5%、10%以上的速度激增。黄金每年的新增产量在2%左右，跟不上社会财富创造的速度。
+
+比如，某一年，一万吨黄金对应一个国家生产的所有产品。下一年，这个国家生产的产品增加到了1.1倍，黄金总量增加到1.02万吨。这就相当于黄金被动增值8%。8%的升值是很高的。那就拿着黄金不动，存起来，就能享受被动升值。
+
+......
+
+全文九千一百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
