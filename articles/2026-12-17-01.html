@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '怪异的美国警察';
+        const CONTENT = `**美国的警察不是全国统一的**，没有一个全国性的公安部、警察总署。
+
+全美有超过一万八千个独立的警察和执法机构，这些机构彼此之间没有上下级隶属关系，各自对本级政府、选民负责，制服、警徽、警车涂装和薪资都不一样。
+
+美国警察有多种：
+
+联邦级执法机构，执行联邦法律、打击跨州犯罪或重大联邦案件，无权指挥地方警察。
+
+州级警察，对州长负责，执行本州法律。
+
+县郡警察，管辖覆盖县郡域，最高长官由当地选民选举产生，只对选民负责。
+
+市镇警察，由市长、镇长或市议会、镇议会任命的警察局长领导，城市日常巡逻、交通、刑事侦查和社区治安。
+
+美国的大学、医院、地铁交通局、港口、国家公园都有自己独立编制的警察部门，同样拥有合法的持枪权和逮捕权。
+
+**这些警察彼此独立，都是平级，谁都指挥不了谁**，联邦警察的级别并不比镇上的警察高，前者指挥不了后者。美国电影经常有小镇警察怼FBI的场景，州县市警察对FBI瞧不上看不顺眼，非常合理。
+
+还有一个更有意思的事情：**美国警察没有保护公民的义务**。
+
+你觉得自己遇到危险，受到威胁，报警，警察过来看一下，没发现什么坏人，就走了，不会一直待着保护你。如果他们发现你受伤，他们会去追犯罪嫌疑人，那是因为犯罪嫌疑人犯法，而不是为了保护你。
+
+这是美国警务法理中最冷酷、也最容易让人震惊的一条铁律，也就是美国法律界著名的公共职责原则。
+
+1981年的沃伦诉哥伦比亚特区案。当时华盛顿特区有三位女性合租在一栋房子里，半夜遭到两名持刀暴徒闯入，其中两名女性被强暴，另一名女性躲在楼上反复拨打紧急服务报警电话。警察两次出警到现场，第一次在楼下按了门铃没人应就走了，第二次甚至连警车都没下开走了。三名女性被歹徒折磨和虐待了14个小时。事后这三名女性起诉华盛顿警察局玩忽职守，但法院最终裁定警察局不承担法律责任，理由就是警察的职责是针对公众整体，而不是对某一个具体公民的法律承诺。
+
+2005年的石城镇诉冈萨雷斯案中，美国最高法院再次重申了这一原则。
+
+当时一位母亲手握法院签发的家暴限制令，反复恳求警察去逮捕违背限制令并带走她三个女儿的前夫，但警察以忙不过来为由推脱，结果三个孩子全部被前夫杀害。
+
+美国最高法院依然判决警察局无需赔偿，明确指出即使是法院签发的保护令，也没有赋予公民要求警察必须采取行动保护自己的宪法权利。
+
+在法律上，警察在**是犯罪发生后的追究者，不是犯罪发生前的保镖**。如果有人威胁要杀你，你报警后警察过来看了一圈没发现违法事实，他们就可以合法离开；只有当凶手真的动手砍伤了你，触犯了州刑法，警察才会介入去追捕凶手，而且他们追捕凶手的原因，在法理上也不是为了替你个人报仇，是因为凶手破坏了法律规定的公共秩序。
+
+**只有一个例外**：比如把你戴上手铐抓进了警车，或者把你关进了看守所，此时你已经失去了自我防卫的能力，警察对你产生必须保护人身安全的法定义务，如果这时候你在拘留所里被别人打伤，警察局就赔得倾家荡产。
+
+因为**警察没有义务保护每一个具体个人**，所以**公民持枪是合法的，保护自己**。
+
+这是公民自我防卫权，法律就必须允许老百姓自己拥有武器，在警察赶到之前自救。
+
+......
+
+全文八千九百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
