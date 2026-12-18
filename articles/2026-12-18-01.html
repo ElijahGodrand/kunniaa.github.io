@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '教育理论和教育家魏书生';
+        const CONTENT = `在高流动性时代，不懂教育理论，生孩子是不负责任的，孩子养成什么样子全凭运气，用脚后跟都知道是什么结果。
+
+什么是好的教育理论？
+
+**看结果**。
+
+国际教育学、发展心理学和教育经济学界公认的评估标准有四个指标：
+
+第一，长期生活与社会经济成就，包括受教育年限、高中及大学毕业率、成年后的就业率、稳定收入水平、个人资产积累以及对社会福利的依赖度。
+
+第二，社会行为与公民表现，违法犯罪率、青少年怀孕率、物质成瘾比例、婚姻稳定性、心理健康水平和人际协作能力。
+
+第三，核心认知与非认知能力提升程度，智商、标准化考试成绩、执行功能、自我控制力、延迟满足能力、好奇心以及抗挫折韧性等非认知特质。
+
+第四，可复制性与投入产出比，教育理论脱离了创始人之后，能否在普通师资、不同文化背景和公立系统中大规模推广，以及每一块钱的教育投入能否带来数倍的社会经济回报。
+
+这个四个标准很高。
+
+**人类历史上，按时间排列，真正经过大规模验证、被学术界与政策认可，取得显著好结果的教育理论有这些**：
+
+第一项，1632年，夸美纽斯确立的班级授课制与系统化普及教育。
+
+夸美纽斯之前，人类教育依靠一对一的师徒制或私人家庭教师，效率极低，知识只掌握在极少数层级手中。
+
+**夸美纽斯提出的按年龄分班、统一教材、循序渐进的班级授课制，随后被普鲁士等国采纳并演变为现代义务教育理论**。
+
+它被公认为极其成功，以极低的社会成本实现了人类历史上首次大规模扫盲。在随后两百多年，推行这一制度的国家迅速完成了工业化转型，人均寿命、识字率和生产力呈指数级跃升，至今仍是全球基础教育的底层架构。
+
+第二项，1870年蒙台梭利创立的儿童之家及早期教育法。
+
+蒙台梭利通过观察，设计了感官教具和混龄自主学习环境。
+
+这一理论在20世纪后期迎来了大量现代神经科学与心理学实验的检验。
+
+美国发展心理学家安吉拉利拉德等人在2006年和2017年发表于顶级期刊《科学》与《心理学前沿》的多项随机对照追踪研究证明，**接受蒙台梭利教育的儿童，在执行功能、阅读与数学能力、创造力以及社会公平感上均显著优于传统幼儿园同龄人。这种优势还能有效缩小不同家庭经济背景带来的起跑线差距**，并且在全球一百多个国家成功复制了上百年。
+
+第三项，1920年马卡连柯的集体主义与劳动教育。
+
+1920年至1935年，马卡连柯在苏联高尔基工学团和捷尔任斯基公社收容了数千名流浪儿和少年犯。他将集体荣誉、尊重人格与现代工业劳动相结合，创造一种新的教育理论。
+
+**在这十几年间，经他手教育的3000多名问题青少年，几乎100%戒除了恶习，不仅没有重新犯罪，反而全部成长为自食其力的工程师、医生、教师和熟练工人**。
+
+这一实践证明了环境改造、集体归属感与责任感对重塑人格的巨大威力。
+
+第四项，1962年，美国高瞻佩里学前教育项目。
+
+这是人类教育史上最著名的长期科学实验，融合了杜威的干中学（**梅蓝天点赞**）与皮亚杰的主动建构理论。
+
+......
+
+全文九千八百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
