@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '分配比创造更重要';
+        const CONTENT = `全人类在2026年创造的全新财富总额，是全球名义GDP，128万亿美元。
+
+事业和职业，就是要找到一种方式，从全球财富切一块给自己，方式不限。这个方式就是一个人生存之道，没有对错，一切皆有可能。
+
+最脏的也可能变成最耀眼的，很多皇帝是盗贼出身。
+
+**一切人的一生都是干这个事情**。
+
+在AI和大模型帮助下，把80亿人的生存之道一个个搞清楚，不是什么难事，把历史上的每个人生存之道研究清楚，也不是难事。
+
+128万亿美元，全球80亿人，平均下来，每人1.5万美元。
+
+也就是说，如果是创造价值，大致就是1.5万美元。
+
+创造价值，就是说，一个人，直接工作对象，是大自然，或者是人的自然部分，比如医生。
+
+反过来，是分配价值，如果一个人直接工作对象，是人的社会属性，比如，管理阶层，就是分配价值。
+
+创造价值，盘子就是每年1.5万美元。这1.5万美元，不会全归个人，扣除折旧，扣除日常生活成本，大概能剩下10%，就是1500美元。这1500空怕未必真的能留得住。
+
+如果去分配价值呢？先不管能不能做到，做到什么程度，先暂且不说，至少这个盘子是128万亿，具体能分配多少看能力。
+
+128万亿比1.5万=85.3亿。
+
+分配比创造重要85.3亿。这个数字太大了，以至于创造价值显得毫无意义。
+
+把重要性减低一万倍吧，也就是85.3万倍。这就是上个视频说的分配财富比创造财富至少重要85万倍的由来。
+
+两种选择，上限天差地别。
+
+选择大于努力。
+
+比如川普，参选总统之前，没融入纽约核心和华尔街精英圈，渴望获得曼哈顿传统老钱家族和文化精英的认可，但始终被视为品味浮夸、爱出风头的外区暴发户。
+
+多次经历赌场与地产债务危机后，美国主流大银行普遍将其列为高风险客户，拒绝提供贷款。
+
+商界与金融巨头认为他的商业模式依赖高杠杆炒作和个人营销，缺乏大企业制度。
+
+现在不一样了。
+
+**选择创造财富这个方向，结果大概率不会令人满意**。
+
+任何一个东西，都要先要从切走财富的角度去研究，再谈其他。别上头，上头自己亏钱，别人赚钱。
+
+**创造财富的人，看起来很有价值。但并不受欢迎**。
+
+**越是纯粹创造财富的人，越容易被人视为牛马，大家尤其要注意这一点**。
+
+已婚中年男就是这类角色。哈哈。
+
+连周星驰都也不例外。
+
+周星驰是非常纯粹的创造财富的人。
+
+......
+
+全文二千四百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
