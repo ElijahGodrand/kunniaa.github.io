@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '资产黑洞';
+        const CONTENT = `有债务，才有资产。先有借钱，才有利息支付，利息形成资产。
+
+如果债务方不支付本息，资产方的价值也就没了。
+
+**只要把钱给出去，都是广义的债**。花钱买东西，看起来是公平交易，实际也是债。
+
+**儿女是债，广义的债，养孩子要花钱的**。
+
+资产看起来稳固，实际上可能一瞬间消失。这种消失叫收割。是有意而为之。养鱼，为的就是收割，难不成让鱼舒舒服服老死？寿终正寝？图个什么？不可能。
+
+**资产是一种承诺，承诺可以改变**。
+
+房子、股票、存款、债券、企业股权，承诺变了，资产就贬值。
+
+比如，所谓私人财产神圣不可侵犯的美国，其实是说抢就抢的。
+
+1933年3月6日，美国宣布全国银行休假并冻结所有存款，存款被冻结一周，普通人既拿不到现金，也无法把存款换成黄金。
+
+银行休假期间，国会迅速通过了紧急银行法案，授权总统全面管制外汇、黄金出口和银行信贷。
+
+3月13日银行重开，政府掌握所有银行的账目和黄金流向，普通人即便取出了纸币，也失去了持有和转移黄金的渠道，被迫接受政府新规。
+
+4月5日政府颁布6102号行政命令，要求私人和机构必须在5月1日前将持有的金币、金条和黄金券上交给美联储，兑换价格每盎司20.67美元。
+
+由于之前已经通过银行冻结和边境管制堵死了退路，民间持金者除了违抗法律面临重罚之外，几乎没有变现和避险的空间，美联储短时间内低成本扩充了巨额黄金储备。
+
+当民间黄金已经被政府收归国有后，政府在1934年1月通过了黄金储备法案，宣布将黄金官价提高到每盎司35美元。
+
+这就是美元贬值了41%，政府手收上来的黄金账面价值暴增了69%。通过这一买一卖，美国政府凭空获得了数十亿美元利润。
+
+**这就是明抢**。政府是强盗是贼。所有的政府本性都是如此。**对此要有清醒的认知**。
+
+也有很多人没这种明抢的法律当回事，不上缴，不兑换。
+
+经济学家米弗里德曼测算，1933年上交给美联储的私人金币只占流通总量的20%到28%左右，大约70%以上的民间黄金都被私人藏匿下来。
+
+只要黄金在1933年3月银行冻结前已经提现成实物金币并放在家里、地下室、农场，政府无从追踪。
+
+法令本身留出了合法的灰色口子。6102号行政命令豁免几种情况：每人允许保留面值100美元以内的金币，大致5盎司，一大家子人分摊就能合法持有几十盎司，牙医和珠宝商等行业用金，以及具有收藏价值的稀有古董金币。
+
+法令没有明确界定什么叫稀有金币，很多持金者把普通金币转入收藏领域，或者熔铸成首饰来规避上交。
+嗅觉敏锐的顶级富豪和机构早在1933年初银行危机爆发前，就已经把黄金海运到了伦敦或瑞士，法令只管辖美国本土，对海外资产鞭长莫及。
+
+**真正被追踪并起诉的，主要是两类人**。
+
+**一类是把黄金托管在银行体系里的人**，比如纽约律师弗雷德里克·坎贝尔在大通国民银行存了5000多盎司黄金，银行在法令出台后拒绝他提取，他起诉银行反而引来了联邦检察官的起诉，黄金被直接没收。
+
+......
+
+全文四千四百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
