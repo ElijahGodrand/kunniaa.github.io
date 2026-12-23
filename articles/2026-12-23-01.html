@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '**（本文不构成任何投资建议，仅为历史、哲学、价值的思考）**。';
+        const CONTENT = `全球每年开采的黄金大约3600吨。黄金矿藏遍布全球各大洲，南极洲除外。
+
+南极洲并不是地质上没有黄金，是国际条约全面禁采、厚重冰盖掩埋、开采成本高到离谱，开采金矿没有价值。
+
+南极洲是有黄金的，南极洲的活火山埃里伯斯山，每天火山气体喷出总重60克至80克的微小金结晶，这些结晶直径只有0.1微米至20微米，气体冷却后，这些金粉就飘落在附近的积雪里，最远能随气流扩散到1000公里之外，太小了，收集成本太高。
+
+**黄金产量高度集中在少数资源大国**。
+
+排名第1的是中国，年产量约384吨，占全球总产量的10%以上，连续多年稳居全球第一大产金国。
+
+第2俄罗斯，年产量约345吨，西伯利亚和远东金矿资源丰富。
+
+第3澳大利亚，年产量约293吨，全球最成熟的大型现代化金矿体系。
+
+随后依次是，加拿大，213吨；秘鲁，209吨；非洲加纳，187吨；美国，157吨；中亚乌兹别克斯坦，125吨；墨西哥，114吨；印尼，104吨。
+
+南非以前很厉害，如今已跌出前十，年产量不到100吨。
+
+金矿公司挖出来的矿石，第一步是矿山粗炼成合质金。在矿区将矿石粉碎、浮选、冶炼后，铸造成纯度在60%至90%之间的粗金块，行业内称为合质金锭。合质金里面还混杂着白银、铜等其他金属。
+
+第二步是送往大型精炼厂提纯。必须专业武装押运，将合质金运往获得伦敦金银市场协会认证的顶级精炼厂，瑞士的瓦尔坎比、庞博、贺利氏，澳大利亚的珀斯铸币厂以及国内的头部精炼厂。精炼厂通过氯化法或电解法，把黄金提纯到99.5%甚至99.99%以上的标准纯度，铸造成重约400盎司，也就是约12.4公斤的国际标准交割金砖。
+
+第三步是通过黄金银行或交易所结算。精炼厂完成提纯后，有的按当日国际现货金价扣除微薄加工费买断矿企的黄金，有的则代为加工后，由矿企卖给合作的大型国际黄金银行，比如摩根大通、汇丰银行、瑞银集团等，或者运往上海黄金交易所、伦敦金银市场、纽约商品交易所的交割库进行大宗挂牌销售。
+
+黄金变成标准金砖进入国际清算网络，就会被四大类终极买家买走。
+
+第一类，大型黄金银行与机构做市商。摩根大通、汇丰等黄金银行从矿企和精炼厂手中成吨买下标准金砖后，一部分存入伦敦和纽约的地下金库，用来支撑全球黄金ETF基金的实物份额，另一部分则作为大宗商品做市库存，转手卖给全球各地的商业银行、对冲基金和主权财富基金。
+
+第二类，各国中央银行。它们不会在公开零售市场买金，是委托国际清算银行或大型黄金银行，在伦敦场外大宗市场秘密签单，成百上千吨地买入标准金砖，运回本国央行地下金库封存。俄罗斯和中国国内开采的绝大多数矿产金，都在本国交易所和央行体系内消化吸收，不会流向欧美市场。
+
+......
+
+全文六千六百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
