@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '秦制的原点';
+        const CONTENT = `秦制，高风险，高收益，高剥夺。
+
+《睡虎地秦简》和《史记》记录秦国的法律，非常离谱。
+
+《睡虎地秦简》《军爵律》，“**从军当以劳论及赐，未拜而死，有罪法耐迁其后，及法耐迁者，皆不得受其爵及赐。**”
+
+士兵在军队中立功，按规定应当依据功劳评定等级并给予赏赐，但如果还没有正式授爵，人就已经死了，或者本人犯了罪、依法应当被判处耐刑，剃去鬓须的耻辱刑，或迁刑，流放边地，连累到他的继承人，以及继承人自己犯了罪应当被判处耐刑或迁刑的，一律剥夺其应得的爵位和赏赐，既不能追封，继承人也无权代领。
+
+《军爵律》，“**欲归爵二级以免亲父母为隶臣妾者一人，及隶臣斩首为公士，谒归公士而免故妻隶妾一人者，许之，免以为庶人。**”
+
+交回两级爵位，只能换亲生父母里沦为隶臣妾的一个人恢复成普通庶人。注意是一人，不是父母两人。如果想把爹妈都赎出来，得交回四级爵位。
+
+这个难度多大？
+
+九死一生。
+
+《商君书》的设定，士兵想升一级爵位，不是随便砍一个后勤民夫或者逃兵就行，斩获敌军甲士首级一颗，也就是披着盔甲的正规军。
+
+秦国普通农民被征去当兵时，绝大多数刚入伍的无爵农夫，没有甲，是轻装炮灰和杂役。
+
+甲很贵，一副皮甲要耗掉多张上等牛皮，鞣制、裁片、钻孔、上漆和皮条编缀，造价高。青铜甲只有精锐和军官才有。
+
+炮灰杂役不配甲。
+
+普通农民刚征召进营，编进徒、校这类辅助和攻城土工作业，挖地道、运粮草、扛云梯、填护城河，手里拿的是长矛、削尖木棍、简易兵器，麻布衣服。
+
+无甲对有甲，单方面被屠杀。
+
+无甲的，人本能就会护住胸口和肚子，侧着身体，减少迎敌面积，每往前迈一步都要躲流矢、防劈砍，出矛慢，阵型一碰就散，胳膊、肩膀、大腿和腹部被划开一道大口子，流血，人就完了。
+
+古代战场上没有抗生素，无甲士兵只要被沾满泥土、粪便和铁锈的箭头，大概率会死于失血、破伤风和伤口化脓感染。
+
+甲士，有长矛、青铜剑，身边还有同伍掩护。
+
+不要想偷奸耍滑，自己先躲着，等双方打得差不多了，累了，两败俱伤了，再上去砍脑袋。不行。
+
+《商君书》和秦律专门防抢人头和冒领。割下首级后必须拴在腰带上继续打仗，战后摆在营地里示众3天，只要同伍或旁边的甲士站出来指认你半路偷割了脑袋，首级当场判给真正出力的人，偷割者要受罚。还有连坐，如果前面顶线的甲士死光了、整伍溃败，你就算手里偷偷割了1颗脑袋，也得先拿去抵掉连坐死罪，白忙活。
+
+一个普通农夫出身的秦卒，要在乱军里活下来，再正面砍死并割下两个披甲精锐的脑袋，还要背着人头撑到战后示众三天、完成军官核验。
+
+想实打实攒够两级爵位，前提是自己没死、同伍没拖后腿、核验没被克扣、授爵前没犯任何小罪。中间即使只踩中一次耐刑、迁刑，前面砍下的人头就都作废了。
+
+父母被没收成隶臣妾时，往往是一家人受连坐一起栽进去，但赎身时必须一个一个往外捞，每捞一个人就销毁二级实打实的军功爵，连带对应的田宅和免役特权归零。
+
+......
+
+全文五千九百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
