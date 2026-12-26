@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '乱纪元教孩子什么';
+        const CONTENT = `有朋友感慨，现在财政、商业、抵押、婚姻，社会都出现很大的问题，不知道孩子未来面临什么。
+
+未来可能是乱纪元。
+
+我们只要从各种乱纪元找到结局不错，高寿，健康，善终的人，总结他们怎么做就行了。乱纪元历史上出现十几次了，经验很多。
+
+**上策是逃**。
+
+这个门槛最低。
+
+三十六计，走为上。
+
+不要去解决问题，解决问题是消耗的过程，谁去解决，谁就一定是亏的，让别人解决。
+
+如果这种混乱不是你导致的，你为什么去解决？你去解决，别人会认为是你的错。不是你撞的你为什么扶？法院都喜欢这么判，哈哈。
+
+要为自己保留解决问题的能力和资源，应对不时之需。
+
+乱的初期，资产还在，秩序惯性还在，这时候走成本最低，等秩序崩溃，路就关了，钱锁死，人不批护照，走不了了。
+
+老子最早出逃的人。
+
+周室衰微，他西出函谷，著五千言出关。
+
+范蠡其次，帮越王勾践消灭吴国，不恋高官，泛舟五湖，三致千金三散之。“**与时逐而不责于人**”，跟时间做生意，不跟人争。
+
+范蠡是加入创业团队最好的例子，要注意观察实控人的态度，如果他稍微有点不客气不礼貌，或者他的狗腿子对你不客气不礼貌，立刻跳槽走人，不要等他翻脸，也不要等取消期权，取消股权，跟他打官司，不智，双重损失，早跑，至少没有浪费时间，运气好，还能留下点股权。
+
+永嘉之乱前，北方士族南渡。王导带走了家谱、门第、政治能力，在江南重建了东晋。
+
+靖康之变前南渡的，产业和性命都保住了，没走的，惨了，要么被掳，要么被查封。
+
+逃，要带对东西，金银，外币，手艺，外语，长期生意网络，熟人圈子。
+
+胡适1949年去美国，1958年去台湾，1962年72岁去世，善终。
+
+钱穆1949年去香港，办新亚书院，1967年去台湾，96岁善终。
+
+张大千1949年出大陆，住印度、巴西、美国，1976年回台湾，1983年85岁善终。
+
+林语堂1949年之后在美国、台湾，1976年81岁善终。
+
+陈寅恪就惨了。
+
+逃，得有准备，要有谋生能力。
+
+1917，20万白俄难民涌入东北和上海，有军官、官员和贵族。很多人，不会英语进不了外资机构，不懂汉语干不了体力活。昔日军官去当门卫、司机，女性去舞厅谋生。三十年代，上海法租界和公共租界，一万多俄侨，大多数都是在贫困线边缘挣扎。
+
+沙俄军官，宫廷侍从，旧官僚，谋生技能是依附于沙皇，沙皇一倒，价值归零。
+
+邬达克就不一样了，他是布达佩斯皇家学院科班出身的建筑师，力学、制图、结构和施工管理，硬通货。
+
+1918年他从西伯利亚战俘营逃出来，手里拿着假俄国护照，瘸着一条腿流落到上海，不会汉语，赶上了上海租界大建设的黄金二十年，从绘图员做到合伙人，1925年自己开业，一路设计出武康大楼、大光明电影院、国际饭店和绿房子。
+
+1946年8月他的事务所被查封，人被软禁在家，他立刻意识到上海的制度红利见顶了，1947年1月就带着妻女和岳父母坐船离开，先去瑞士和罗马，参与了梵蒂冈圣彼得墓地下的保护性发掘与修复，随后定居美国加州伯克利，在海崖边给自己盖了房子，1958年去世，终年65岁。
+
+......
+
+全文四千四百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
