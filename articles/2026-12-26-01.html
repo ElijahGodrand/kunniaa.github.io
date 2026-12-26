@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '六亿年后的人类';
+        const CONTENT = `人在宇宙的地位非常渺小。人类生存全靠太阳。
+
+在太阳系，太阳的质量占比是99.86%，其他行星加起来，0.14%。地球占比百万分之三。
+
+一个人，如果体重100斤，百万分之三就是**150毫克**。
+
+一只蜜蜂，大约100毫克。大一点的蛆50毫克，3只左右。
+
+一个体重100斤的人，养活一只蜜蜂或者三条蛆，难度很小，地球在太阳眼里就是这么个地位。
+
+地球在太阳系微不足道。
+
+人在地球微不足道。
+
+2026年，地球83亿人口，体重按照60公斤计算，把全人类紧密压缩成一个球，它的**直径大约在2.0到2.15公里之间**，公里级肉球，是地球体积两万亿分之一。
+
+地球的生态系统依赖太阳，人依赖地球的生态系统。
+
+地球进化出生命是极其偶然的事情。
+
+太阳的光，穿过1.5亿公里真空，抵达地球。
+
+地球质量不能太小，否则大气层太薄，保不住水，质量也不能太大，否则大气层太厚，太保暖，水都气化了，没有液态水没法进化生命。
+
+行星要有磁场偏转太阳风，否则大气会被剥蚀。
+
+要有板块构造把碳以岩石的形式埋进地幔再从火山吐回大气，让表面温度在几十亿年里不失控。
+
+反照率0.29到0.30，让地表平均温度在0到15摄氏度的区间，水能以液态存在。
+
+自转轴倾角23度，才有四季。
+
+外侧的木星和土星挡住相当一部分彗星撞击。
+
+这些缺少任何一个，生命不会产生。
+
+太阳光谱峰值约在500纳米，正落在可见光中间。
+
+叶绿素a的吸收峰在430纳米和662纳米。含有叶绿素a的藻类和植物的光合系统对这一波段利用率最高。
+
+可见光能穿透水层几十米到上百米。有光，水里就有藻类和植物，就出现吃草的动物，然后就会出现吃肉的动物。海洋就有了生态体系。
+
+特殊情况下，比如海底，没有光，有温泉，能产生不依赖光合作用的生态系统。
+
+加拉帕戈斯裂谷约2500米深处，这个深度没有任何光，水温接近冰点，海水沿裂隙渗入大洋地壳，被下面的岩浆加热，在高温高压下溶解岩石里的硫化物和金属，水含大量硫化氢、甲烷、氢气，然后从裂口喷回海里。
+
+海底细菌把硫化氢氧化成硫酸盐，把甲烷氧化成二氧化碳，用反应能量把无机碳固定成有机物。其他生物靠吃细菌从简单到复杂进化出来，有蛤、有红色羽状管虫，有蟹和鱼。
+
+如果太阳熄灭，地球表面降温，陆地和海洋的生态系统会在数年到数十年内崩解，全部死亡。
+
+**地球以外没有生命**。
+
+太阳系都查过了，火星的土壤和大气，金星的硫酸云，木卫二的冰下海洋，土卫二的羽流，泰坦的甲烷湖，都没有生命。
+
+......
+
+全文四千七百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
