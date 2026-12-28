@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '许文强的时间窗很短';
+        const CONTENT = `《上海滩》的结局，许文强和丁力联手干掉冯敬尧，冯程程心灰意冷，远赴法国。许文强告别上海滩，去法国找程程，离开的前一晚被伏击，**乱枪扫射，死于街头**。
+
+《上海滩》的时代，大致是上个世纪三十年代，1932年至1937年之间。锚点是冯敬尧与日本人勾结。上海滩帮会与日本勾结集中在这个年代，尤其是1931年九一八事变之后，至1937年淞沪会战。
+
+1932年至1937年这个窗口期，恰好覆盖一二八事变后上海短暂的畸形繁荣。1937年淞沪会战爆发后，旧秩序解体，畸形繁荣消失。
+
+繁荣才有故事。萧条没有故事。
+
+根据剧情，许文强前后在上海不超过三年，大致判定死在1934年。
+
+他不死，出路也不多。
+
+许文强如果躲过伏击，1934年坐船去了法国，最多能待上5年。
+
+1939年9月法国对德宣战，外籍侨民登记变严，物价飞涨，1940年6月巴黎沦陷，维希政府上台，一个既不是法籍，又没有家族产业，很难在那里过体面生活，即使他有钱。
+
+必须回来，携家带口回来。
+
+回来落点也不多。
+
+最好是香港。
+
+1939年到1941年年底，香港还没沦陷。许文强懂英文，燕京大学毕业，混过帮会，对法国熟悉，在香港洋行、报馆、黑市、黑社会、地下情报网都能谋生。
+
+问题是香港的安稳日子也只有两年。
+
+1941年12月太平洋战争爆发，日军打进香港，他还得走。
+
+1939年回上海是不行的，此时上海已经进入孤岛时期，公共租界和法租界被日军包围，上海帮派跟日伪76号特工斗得你死我活，不是他的时代了。
+
+往内地走，无非两条路，重庆或者延安。
+
+去重庆，似乎也不太可行。许文强在燕京大学参与学生运动，坐牢3年。国民党对燕京大学、北平学运坐过牢、海外定居四五年的组合，会查祖宗三代，会反复追问他在狱中接触过谁，出狱后为什么突然南下上海，是谁保他进的法租界。
+
+他在上海说不清的，先在戏院当小职员，很快当了老板，又成了法租界头号大亨冯敬尧的心腹，然后干掉冯敬尧，莫名其妙去了法国待上5年。
+
+这种履历，只从事实分析，他要么是背景极深的地下情报人员，要么是拿了日本人或法国人津贴的双面线人。
+
+重庆如果觉得他有价值，可能会先软禁在歌乐山磁器口附近的招待所里甄别几个月，把他在北平、上海、法国的每一个熟人核对一遍。核对完如果没有实锤，丢去冷门部门当翻译，整理外文剪报，派去前线做没有实权的联络官，派个贴身卫兵做监控。
+
+另一种可能，派他潜回上海刺杀汉奸，套取情报，九死一生，一次性消耗品。如果侥幸成功，回来大概率是余则成，派到某个站，当个中层。
+
+......
+
+全文七千六百字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
