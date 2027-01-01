@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆尼Kunniaa的文章</title>
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'serif': ['Noto Serif SC', 'serif'],
+                    },
+                    colors: {
+                        'cream': '#FDFBF7',
+                        'ink': '#2C2C2C',
+                        'gray-warm': '#6B6B6B',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Noto Serif SC', serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        .content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.9;
+        }
+        .content strong {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <header class="fixed top-0 left-0 w-full text-left pl-[30%] py-4 pr-8 text-sm sm:text-base text-ink italic bg-cream/80 backdrop-blur">
+        <div class="pl-4 sm:pl-6 lg:px-8 space-y-2">
+            <p>荣耀不在终点，荣耀在路上。</p>
+            <div class="h-px bg-gradient-to-r from-ink from-40% to-transparent w-80"></div>
+        </div>
+    </header>
+
+    <main class="max-w-2xl ml-[30%] mr-8 px-4 sm:px-6 lg:px-8 pt-16 pb-24">
+        <h1 id="article-title" class="text-[22px] font-semibold text-ink mb-8 leading-relaxed"></h1>
+        <div id="article-content" class="content text-base text-ink"></div>
+    </main>
+
+    <footer class="fixed bottom-0 left-0 w-full text-left pl-[30%] py-3 pr-8 text-sm text-gray-warm bg-cream/80 backdrop-blur">
+        <div class="flex gap-5 pl-4 sm:pl-6 lg:px-8">
+            <!--a href="https://x.com/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" class="w-5 h-5">
+            </a-->
+            <a href="https://medium.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/medium.svg" alt="Medium" class="w-5 h-5">
+            </a>
+            <a href="https://www.zhihu.com/people/KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/zhihu.svg" alt="知乎" class="w-5 h-5">
+            </a>            
+            <a href="https://weibo.com/u/2796631153" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/sinaweibo.svg" alt="微博" class="w-5 h-5">
+            </a>
+            <a href="https://www.youtube.com/@KunniaaDotCom" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/youtube.svg" alt="YouTube" class="w-5 h-5">
+            </a>
+            <a href="https://space.bilibili.com/14921174" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/bilibili.svg" alt="B站" class="w-5 h-5">
+            </a>
+            <a href="https://v.douyin.com/khena__k0tA/" target="_blank" class="opacity-70 hover:opacity-100 transition-opacity">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" class="w-[18px] h-[18px]" fill="#000">
+                    <path d="M937.386667 423.850667a387.84 387.84 0 0 1-232.874667-77.824v352.341333C704.512 878.250667 565.930667 1024 394.922667 1024S85.333333 878.250667 85.333333 698.368c0-179.882667 138.581333-325.632 309.589334-325.632 17.066667 0 33.706667 1.450667 49.92 4.266667v186.624a131.754667 131.754667 0 0 0-48.64-9.216c-76.288 0-138.154667 65.024-138.154667 145.322666 0 80.213333 61.866667 145.322667 138.24 145.322667 76.202667 0 138.069333-65.109333 138.069333-145.322667V0h172.714667c0 134.485333 103.68 243.541333 231.594667 243.541333v180.309334h-1.28"/>
+                </svg>
+            </a>
+        </div>
+        <div class="pl-4 sm:pl-6 lg:px-8 mt-1">© 2026 Kunniaa. All rights reserved.</div>
+    </footer>
+
+    <script>
+        // ═══════════════════════════════════════=
+        //  使用说明：改这两个变量即可
+        // ═══════════════════════════════════════=
+        const TITLE = '全球MDI产业是怎么赚钱的';
+        const CONTENT = `**（本文不构成任何投资建议，仅为历史、哲学、价值的思考）**。
+
+MDI，二苯基甲烷二异氰酸酯，重要的聚氨酯核心原料，有点像盖房子的水泥或者做面包的面粉。
+
+它是聚氨酯反应里的交联骨架，把 MDI 和多元醇按比例混合在一起，两种液体就会迅速发生化学反应，一边放出热量一边发泡或者固化，变出多种软硬、密度、弹性和隔热性能完全不同的高分子材料。
+
+调整配方比例和工艺条件，同一种基础原料，既能做出像石头一样硬的保温板，也能做出踩上去回弹极好的鞋底和沙发垫。
+
+在纪录片或者海外装修视频，经常看到工人背着两个大罐子，拿着喷枪往木框架墙体和阁楼屋顶上一喷，两个罐子里的原料在枪头混合喷出，液体几秒钟就迅速膨胀、凝固成一层厚实淡黄色泡沫的画面。
+
+两个罐子，其中一罐是俗称黑料的聚合 MDI，另一罐是俗称白料的组合聚醚多元醇，里面预先调好了催化剂、发泡剂和阻燃剂。两种液体撞上墙面后立刻发生放热反应，体积在几秒到十几秒内膨胀几十倍，把木柱缝隙、电线管周围和屋顶死角合缝填充。
+
+欧美国家盖独栋住宅和翻新老房子特别爱用它，因为当地木结构房屋多，缝隙多、漏风严重，而且人工费贵。
+
+传统做法要一块块裁剪玻璃棉或者岩棉往墙里塞，边角很难贴合，喷涂聚氨酯泡沫既能隔热保温，又能同时起到气密防风和防潮作用，熟练工人一天就能喷完一整面墙或者整个阁楼。
+
+施工现场通常还能看到两种软硬不同的版本。一种是开孔型软泡，密度低、手感偏软、吸音降噪效果好，常用来填内墙和阁楼；另一种是闭孔型硬泡，气泡彼此封闭、硬得像石头，隔热效率和防水防潮能力更强，还能顺带增强木结构墙体的整体刚性。
+
+五金店卖的单罐装填缝发泡胶，用来堵空调孔和门窗缝隙的小瓶子，里面装的也是聚氨酯预聚体，提前把 MDI 和多元醇做成了半成品，喷出来后靠吸收空气里的水汽慢慢固化膨胀。
+
+**聚合 MDI 占全球总消费量的七成以上，主要是硬质聚氨酯泡沫和强力胶黏剂**。它的导热系数极低，在目前大规模量产的常见保温材料里，硬泡聚氨酯的隔热效率几乎排在最前面。
+
+冰箱、冰柜、热水器夹层以及冷链集装箱和冷库墙体，基本都离不开聚合 MDI。同样厚度的冰箱外壳，用它发泡填充就能留出更大的内部储物空间，同时大幅降低压缩机耗电。
+
+建筑外墙保温板、屋顶喷涂防水保温层以及供热保温管道，也是聚合 MDI 的消耗大户。欧美和中东市场对建筑节能标准卡得很严，构成了全球 MDI 最稳的基本盘。
+
+最近几年聚合 MDI 增长最快的用途之一是无醛人造板胶黏剂。
+
+传统木工板和刨花板常用含甲醛的脲醛树脂胶，而用 MDI 做胶水能和木材纤维里的水分反应形成牢固化学键，**生产过程不添加甲醛，防潮强度也更高**，在定制家居和装修板材里的渗透率一直在上升。
+
+**纯 MDI 占总消费量大约两成多，做弹性体、合成革、氨纶和软泡，更贴近日常穿戴和汽车内饰**。
+
+运动鞋中底、耐磨大底以及人造革箱包和沙发面料，大量用到纯 MDI 合成的聚氨酯树脂和热塑性弹性体，同时兼顾了耐磨、耐折弯和轻便回弹。
+
+弹力牛仔裤、瑜伽服和泳衣里拉长后能迅速缩回去的氨纶纤维，以及汽车里的方向盘、仪表盘表皮、高回弹座椅坐垫和隔音减震垫，也用纯 MDI 来提供韧性和舒适度。
+
+**全球工业界很难把 MDI 换掉**，因为它同时有性能、成本和加工效率三个平衡点，想找一种同样便宜、发泡成型快、隔热效果好、粘接力强而且既能做硬板又能做弹力纤维的替代原料，目前在百万吨级工业规模上还没有出现真正的全能对手。
+
+......
+
+全文一万字。
+
+
+我是昆尼Kunniaa，观察 · 思考 · 重构。`;
+        // ═══════════════════════════════════════
+
+        document.getElementById('article-title').textContent = TITLE;
+
+        const contentDiv = document.getElementById('article-content');
+        const paragraphs = CONTENT.split('\n\n');
+
+        paragraphs.forEach(para => {
+            const trimmed = para.trim();
+            if (!trimmed) return;
+            const p = document.createElement('p');
+            p.innerHTML = trimmed.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+            contentDiv.appendChild(p);
+        });
+    </script>
+</body>
+</html>
